@@ -11,7 +11,7 @@ Managing the flow of millions of daily commuters is a high-stakes Data Science c
 ## 🛠️ Tech Stack
 
   * **Language:** Python 3.x
-  * **Data Processing:** Pandas, NumPy
+  * **Data Processing:** Pandas, NumPy, Statsmodels
   * **Machine Learning:** Scikit-Learn (Isolation Forest / Autoencoders)
   * **Visualization:** Matplotlib, Seaborn, Plotly
   * **Version Control:** Git & GitHub
