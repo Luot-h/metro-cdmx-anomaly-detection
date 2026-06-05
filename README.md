@@ -48,7 +48,7 @@ To run this project locally, follow these steps:
 
 ## 👥 The Team
 
-This project is a collaborative effort by:
+This project is a collaborative effort by cocreators:
 
   * **Rogelio Perez** - *Data Scientist Software Engineer / Lead*
   * **Evelyn Escudero** - *Data Scientist*
