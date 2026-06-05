@@ -51,7 +51,7 @@ To run this project locally, follow these steps:
 This project is a collaborative effort by:
 
   * **Rogelio Perez** - *Data Scientist Software Engineer / Lead*
-  * **Evelyn Escudero** - *Data Scientist *
+  * **Evelyn Escudero** - *Data Scientist*
   * **Juan Mendiola** - *Data Scientist*
 
 -----
